@@ -1,0 +1,13 @@
+amount: 3277906.00
+flat interest rate: 10.85
+Tenure: 12 years
+
+
+prepayment sample (installment number - amount) :
+
+12 - 300000
+18 - 300000
+24 - 300000
+30 - 300000
+36 - 400000
+42 - 400000
